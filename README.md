@@ -71,6 +71,28 @@ The dashboard measures recorded claims against recorded premiums. Without verifi
 
 **Harsh Kumar** · [Portfolio](https://harsh12103.github.io/) · [GitHub](https://github.com/harsh12103)
 
+
+## Project structure
+
+```text
+insurance-claims-analytics/
+├── README.md  # Project documentation and interpretation
+├── InsuranceData.csv  # Dataset
+├── INSURANCE_DATA_LICENSE.txt  # Notice accompanying the public data copy
+├── insurance-dashboard.png  # Full dashboard screenshot
+├── readme-kpi-cards.png  # Dashboard detail
+├── readme-policy-records-by-gender.png  # Dashboard detail
+├── readme-premium-by-policy.png  # Dashboard detail
+├── readme-active-inactive.png  # Dashboard detail
+├── readme-claims-by-status.png  # Dashboard detail
+├── readme-claim-amount-by-age.png  # Dashboard detail
+└── readme-policy-status-matrix.png  # Dashboard detail
+```
+
+**Files:** [InsuranceData.csv](InsuranceData.csv) · [INSURANCE_DATA_LICENSE.txt](INSURANCE_DATA_LICENSE.txt).
+
+The CSV contains 10,004 practice records with policy, claim and customer keys. Sum `PremiumAmount`, `CoverageAmount` and `ClaimAmount` to reproduce the three headline cards. A [public copy of the same practice file](https://github.com/Harish-Uta17/Insurance-Claims-Analytics-Dashboard/blob/main/InsuranceData.csv) and its accompanying MIT notice are credited here.
+
 ## Full dashboard
 
 ![Full insurance Power BI dashboard](insurance-dashboard.png)
