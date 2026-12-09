@@ -14,7 +14,7 @@ This portfolio project uses SQL and Power BI to explore policy coverage, premium
 
 The dataset contains 10,004 source rows. Don’t assume that is the number of unique policies or unique claims. To calculate claim rate, divide distinct policies with claims by distinct policies in the same population. For claims as a share of premiums, align the policy cohort and time scope first.
 
-![Insurance KPI cards for premium, coverage and claim amounts](readme-kpi-cards.png)
+![Insurance KPI cards for premium, coverage and claim amounts](Screenshots/readme-kpi-cards.png)
 
 ## Charts and interpretation
 
@@ -22,37 +22,37 @@ The dataset contains 10,004 source rows. Don’t assume that is the number of un
 
 The dashboard shows 5,001 female and 5,003 male records. Check customer IDs before interpreting these counts as unique people.
 
-![Dashboard records by gender](readme-policy-records-by-gender.png)
+![Dashboard records by gender](Screenshots/readme-policy-records-by-gender.png)
 
 ### 2. Premium amount by policy type
 
 Travel has the largest displayed premium total (2.5M). Compare per-policy figures before concluding individual travel policies cost more.
 
-![Premium amount by policy type](readme-premium-by-policy.png)
+![Premium amount by policy type](Screenshots/readme-premium-by-policy.png)
 
 ### 3. Active and inactive policies
 
 The visual shows roughly 58% active and 42% inactive. This is a status snapshot, not a cancellation or retention rate.
 
-![Active and inactive policies](readme-active-inactive.png)
+![Active and inactive policies](Screenshots/readme-active-inactive.png)
 
 ### 4. Claims by status
 
 Rejected claims have the highest displayed count, followed by settled and pending. Reconcile rounding and count distinct claim IDs before comparing rates.
 
-![Claims by status](readme-claims-by-status.png)
+![Claims by status](Screenshots/readme-claims-by-status.png)
 
 ### 5. Claim amount by age group
 
 Adults account for the largest recorded claim amount (8.8M). Check claim frequency, policy count and large claims before treating age as a risk factor.
 
-![Claim amount by age group](readme-claim-amount-by-age.png)
+![Claim amount by age group](Screenshots/readme-claim-amount-by-age.png)
 
 ### 6. Claim amounts by policy and status
 
 This matrix shows recorded amounts split by pending, rejected and settled. Use it to diagnose which statuses drive totals; don’t read the total as paid losses.
 
-![Claim amounts by policy and status](readme-policy-status-matrix.png)
+![Claim amounts by policy and status](Screenshots/readme-policy-status-matrix.png)
 
 ## Data and approach
 
@@ -76,23 +76,31 @@ The dashboard measures recorded claims against recorded premiums. Without verifi
 
 ```text
 insurance-claims-analytics/
-├── README.md  # Project documentation and interpretation
-├── InsuranceData.csv  # Dataset
-├── INSURANCE_DATA_LICENSE.txt  # Notice accompanying the public data copy
-├── insurance-dashboard.png  # Full dashboard screenshot
-├── readme-kpi-cards.png  # Dashboard detail
-├── readme-policy-records-by-gender.png  # Dashboard detail
-├── readme-premium-by-policy.png  # Dashboard detail
-├── readme-active-inactive.png  # Dashboard detail
-├── readme-claims-by-status.png  # Dashboard detail
-├── readme-claim-amount-by-age.png  # Dashboard detail
-└── readme-policy-status-matrix.png  # Dashboard detail
+├── Dataset/
+│   ├── README.md
+│   ├── InsuranceData.csv
+│   └── INSURANCE_DATA_LICENSE.txt
+├── Screenshots/
+│   ├── README.md
+│   ├── insurance-dashboard.png
+│   ├── readme-kpi-cards.png
+│   ├── readme-policy-records-by-gender.png
+│   ├── readme-premium-by-policy.png
+│   ├── readme-active-inactive.png
+│   ├── readme-claims-by-status.png
+│   ├── readme-claim-amount-by-age.png
+│   └── readme-policy-status-matrix.png
+└── README.md
 ```
 
-**Files:** [InsuranceData.csv](InsuranceData.csv) · [INSURANCE_DATA_LICENSE.txt](INSURANCE_DATA_LICENSE.txt).
+**Browse:** [Dataset](Dataset/) · [Screenshots](Screenshots/)
+
+**Files:** [InsuranceData.csv](Dataset/InsuranceData.csv) · [INSURANCE_DATA_LICENSE.txt](Dataset/INSURANCE_DATA_LICENSE.txt).
 
 The CSV contains 10,004 practice records with policy, claim and customer keys. Sum `PremiumAmount`, `CoverageAmount` and `ClaimAmount` to reproduce the three headline cards. A [public copy of the same practice file](https://github.com/Harish-Uta17/Insurance-Claims-Analytics-Dashboard/blob/main/InsuranceData.csv) and its accompanying MIT notice are credited here.
 
+Original root-level data and image paths remain available for existing links.
+
 ## Full dashboard
 
-![Full insurance Power BI dashboard](insurance-dashboard.png)
+![Full insurance Power BI dashboard](Screenshots/insurance-dashboard.png)
